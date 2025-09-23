@@ -1,9 +1,9 @@
-# MaqEspinhoCork.com
+# MaqEspinhoCork.com 2019 (DEPRECATED)
 
-FULL-STACK WEB APPLICATION Deployed at http://www.maqespinhocork.com
+FULL-STACK WEB APPLICATION
 
-Uses HTML5, CSS3, Bootstrap 4, JavaScript, jQuery, Node.js, Express, Passport.js, MongoDB, among other tecnhologies.
+The 2019 version of the https://www.maqespinhocork.com website, using HTML5, CSS3, Bootstrap 4, JavaScript, jQuery, Node.js, Express, Passport.js, MongoDB, Heroku, among other tecnhologies.
 
 In the Back-end Area, the client is able do Add, Edit and Remove "Máquinas" (Industrial Machines, the product that this company sells), with a very simple and effective interface.
 
-There are a few Front-end tweaks that I will be adding in the future, as well as a Google Maps API, but it is 100% complete as it is, and as far as all the back-end features go.
+The new and already deployed version can the seen at https://github.com/DarKouto/maqespinhocork25
